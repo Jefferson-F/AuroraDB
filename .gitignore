@@ -1,0 +1,53 @@
+
+build/
+cmake-build-*/
+out/
+
+
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+_deps/
+compile_commands.json
+
+
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.o
+*.obj
+*.pdb
+
+
+benchmark-data/
+benchmark-results/
+*.db
+*.idx
+*.csv
+
+# Local IDE/editor files
+.idea/
+.vscode/
+*.user
+*.suo
+*.swp
+*.swn
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Local analysis scratch files
+artigo_tcc*_extracted.txt
+notebook_outputs.txt
